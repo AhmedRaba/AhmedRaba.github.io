@@ -122,11 +122,6 @@ a, button { touch-action: manipulation; }
 .case-studies .project:first-of-type { padding-top: clamp(1.5rem, 3vw, 2.5rem); }
 .case-studies .project:target .project-copy h3 { color: var(--accent); }
 .board .project-gallery--waraqy { --mat: #e5eee8; }
-.waraqy-galleries { display: grid; gap: .875rem; min-width: 0; }
-.waraqy-gallery-heading, .waraqy-gallery-language summary { font-size: .9375rem; font-weight: 670; }
-.waraqy-gallery-heading { margin: .2rem .375rem .65rem; }
-.waraqy-gallery-language summary { cursor: pointer; padding: .625rem .875rem; border: 1px solid var(--rule); border-radius: .625rem; }
-.waraqy-gallery-language[open] .project-gallery { margin-top: .625rem; }
 .board .project-gallery--wasla { --mat: #f8ebe4; }
 .board .project-gallery--amel { --mat: #e9eff8; }
 
