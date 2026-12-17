@@ -99,8 +99,8 @@ a, button { touch-action: manipulation; }
 .tile--wasla .tile-art img:last-child { transform: translateY(12%); }
 .tile--amel-tech .tile-art { inset: 39% 7% -20%; justify-content: end; padding-inline-end: 12%; }
 .tile--amel-tech .tile-art img { max-width: 44%; }
-.tile--crypto-tracker .tile-art { inset: 11% 11% -13% 42%; justify-content: center; }
-.tile--crypto-tracker .tile-art img { width: auto; height: 100%; max-width: 44%; align-self: start; }
+.tile--crypto-tracker .tile-art { inset: 42% 7% -8%; justify-content: center; gap: 1rem; }
+.tile--crypto-tracker .tile-art img { width: auto; height: 145%; max-width: 42%; align-self: start; }
 .tile--crypto-tracker .tile-art img:last-child { transform: translateY(12%); }
 .tile-arrow {
   position: absolute;
