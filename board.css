@@ -70,7 +70,7 @@ a, button { touch-action: manipulation; }
 .tile--waraqy { grid-row: span 2; --tile-bg: #224738; --tile-ink: #fff7e7; --tile-wash: #315b49; }
 .tile--wasla { grid-column: span 2; --tile-bg: #f4c5b0; --tile-ink: #3c231b; --tile-wash: #edaa8c; }
 .tile--amel-tech { --tile-bg: #dce8f5; --tile-ink: #1b304a; --tile-wash: #bdd4ec; }
-.tile--crypto-tracker { --tile-bg: #ded6f5; --tile-ink: #2e2150; --tile-wash: #c7b8ee; }
+.tile--crypto-tracker { --tile-bg: #17212b; --tile-ink: #f3f6f8; --tile-wash: #22313d; }
 .tile > a {
   position: relative;
   isolation: isolate;
@@ -99,9 +99,12 @@ a, button { touch-action: manipulation; }
 .tile--wasla .tile-art img:last-child { transform: translateY(12%); }
 .tile--amel-tech .tile-art { inset: 39% 7% -20%; justify-content: end; padding-inline-end: 12%; }
 .tile--amel-tech .tile-art img { max-width: 44%; }
-.tile--crypto-tracker .tile-art { inset: 42% 7% -8%; justify-content: center; gap: 1rem; }
-.tile--crypto-tracker .tile-art img { width: auto; height: 145%; max-width: 42%; align-self: start; }
-.tile--crypto-tracker .tile-art img:last-child { transform: translateY(12%); }
+.tile--crypto-tracker .tile-copy { position: relative; z-index: 2; width: 100%; max-width: 100%; }
+.tile--crypto-tracker h3 { color: #f5f7f8; font-size: clamp(1.5rem, 2vw, 1.875rem); white-space: nowrap; }
+.tile--crypto-tracker p { max-width: 30ch; color: #b6c5ce; }
+.tile--crypto-tracker .tile-art { z-index: 0; inset: 45% 8% -19%; justify-content: center; gap: 1rem; }
+.tile--crypto-tracker .tile-art img { width: auto; height: 145%; max-width: 43%; align-self: start; border: 1px solid #52616d; border-radius: .55rem .55rem 0 0; }
+.tile--crypto-tracker .tile-art img:last-child { transform: translateY(9%); }
 .tile-arrow {
   position: absolute;
   z-index: 1;
@@ -204,6 +207,10 @@ a, button { touch-action: manipulation; }
   .tile--waraqy .tile-art { inset-block-start: 35%; }
   .tile--wasla .tile-art { inset-block-start: 37%; inset-inline-start: 35%; }
   .tile--amel-tech .tile-art, .tile--crypto-tracker .tile-art { inset-block-start: 49%; }
+  .tile--crypto-tracker .tile-copy { width: 100%; max-width: 100%; }
+  .tile--crypto-tracker h3 { font-size: 1.35rem; }
+  .tile--crypto-tracker .tile-art { inset: 55% 7% -19%; justify-content: center; gap: .75rem; }
+  .tile--crypto-tracker .tile-art img { max-width: 44%; }
   .tile-copy { max-width: 100%; }
   .tile--amel-tech .tile-arrow, .tile--crypto-tracker .tile-arrow { inset: auto .5rem .5rem auto; }
   .tile h3 { text-wrap: wrap; }
