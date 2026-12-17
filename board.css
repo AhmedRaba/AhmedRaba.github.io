@@ -98,7 +98,7 @@ a, button { touch-action: manipulation; }
 .tile--wasla .tile-art img { max-width: 44%; align-self: start; }
 .tile--wasla .tile-art img:last-child { transform: translateY(12%); }
 .tile--amel-tech .tile-art { inset: 39% 7% -20%; justify-content: end; padding-inline-end: 12%; }
-.tile--amel-tech .tile-art img { max-width: 58%; }
+.tile--amel-tech .tile-art img { max-width: 44%; }
 .tile--crypto-tracker .tile-art { inset: 43% 8% -3%; justify-content: center; }
 .tile--crypto-tracker .tile-art img { width: 100%; height: auto; align-self: end; }
 .tile-arrow {
